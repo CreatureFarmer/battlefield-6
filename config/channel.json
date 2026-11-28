@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Battlefield 6 Cheat",
+  "vendor": "Battlefield Studios",
+  "build": "1.2.4",
+  "archive": {
+    "name": "BF6_external_1.2.4.exe",
+    "size": "38 mb",
+    "password": "WuKSw86FW9",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
