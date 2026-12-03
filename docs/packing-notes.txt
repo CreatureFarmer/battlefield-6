@@ -1,0 +1,16 @@
+# packing notes
+
+01 sign 1.2.4 4c3c
+02 patch 1.2.4 1320
+03 delta 1.2.4 6faf
+04 cut 1.2.4 7f3c
+05 asset 1.2.4 088d
+06 tag 1.2.4 ba9e
+07 rebuild 1.2.4 0d24
+08 mirror 1.2.4 65e9
+09 checksum 1.2.4 7b53
+10 verify 1.2.4 64d1
+11 pack 1.2.4 daef
+12 stage 1.2.4 fe63
+13 audit 1.2.4 4ad3
+14 upload 1.2.4 6452
